@@ -1,23 +1,23 @@
 package LLD.DesignPrincipal.CreationPattern;
 import java.util.*;
-
-class Instacnce{
+// Eger Loading -threadSafe,
+class Instance{
    private static int count=0;
-   private Instacnce(){}
-    private  static final Instacnce instacnce=new Instacnce();
-    public static  Instacnce getInstance(){
+   private Instance(){}
+    private  static final Instance Instance=new Instance();
+    public static  Instance getInstance(){
         count++;
-        return instacnce;
+        return Instance;
     }
     public int getCount(){return count;}
 }
 public class SingltonDP {
     public static void main(String[] args) {
-//        Instacnce instacnce=new Instacnce();  //cannot able to do
+//        Instance Instance=new Instance();  //cannot able to do
 
-        Instacnce instacnce1=Instacnce.getInstance();
-        Instacnce instacnce2=Instacnce.getInstance();
-        System.out.println(instacnce1.getCount());
+        Instance Instance1=Instance.getInstance();
+        Instance Instance2=Instance.getInstance();
+        System.out.println(Instance1.getCount());
 
 
     }
